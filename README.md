@@ -388,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0039-combination-sum](https://github.com/rj-karan/my-leetcode-db/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/rj-karan/my-leetcode-db/tree/master/0077-combinations) |
+| [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 | [0980-unique-paths-iii](https://github.com/rj-karan/my-leetcode-db/tree/master/0980-unique-paths-iii) |
 ## Breadth-First Search
 |  |
@@ -426,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 | [0130-surrounded-regions](https://github.com/rj-karan/my-leetcode-db/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rj-karan/my-leetcode-db/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rj-karan/my-leetcode-db/tree/master/0547-number-of-provinces) |
@@ -503,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Tree
 |  |
 | ------- |
+| [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rj-karan/my-leetcode-db/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Data Stream
 |  |
@@ -524,4 +527,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/rj-karan/my-leetcode-db/tree/master/1201-ugly-number-iii) |
+## Binary Tree
+|  |
+| ------- |
+| [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 <!---LeetCode Topics End-->

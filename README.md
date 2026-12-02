@@ -430,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 | [0130-surrounded-regions](https://github.com/rj-karan/my-leetcode-db/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rj-karan/my-leetcode-db/tree/master/0200-number-of-islands) |
+| [0437-path-sum-iii](https://github.com/rj-karan/my-leetcode-db/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/rj-karan/my-leetcode-db/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/rj-karan/my-leetcode-db/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/rj-karan/my-leetcode-db/tree/master/1020-number-of-enclaves) |
@@ -506,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
+| [0437-path-sum-iii](https://github.com/rj-karan/my-leetcode-db/tree/master/0437-path-sum-iii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rj-karan/my-leetcode-db/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Data Stream
 |  |
@@ -531,4 +533,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
+| [0437-path-sum-iii](https://github.com/rj-karan/my-leetcode-db/tree/master/0437-path-sum-iii) |
 <!---LeetCode Topics End-->

@@ -399,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0130-surrounded-regions](https://github.com/rj-karan/my-leetcode-db/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rj-karan/my-leetcode-db/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rj-karan/my-leetcode-db/tree/master/0547-number-of-provinces) |
@@ -434,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 | [0130-surrounded-regions](https://github.com/rj-karan/my-leetcode-db/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rj-karan/my-leetcode-db/tree/master/0200-number-of-islands) |
@@ -514,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 | [0437-path-sum-iii](https://github.com/rj-karan/my-leetcode-db/tree/master/0437-path-sum-iii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rj-karan/my-leetcode-db/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -541,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 | [0437-path-sum-iii](https://github.com/rj-karan/my-leetcode-db/tree/master/0437-path-sum-iii) |
 <!---LeetCode Topics End-->

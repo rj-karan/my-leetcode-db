@@ -459,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/rj-karan/my-leetcode-db/tree/master/0225-implement-stack-using-queues) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rj-karan/my-leetcode-db/tree/master/2073-time-needed-to-buy-tickets) |
 ## Enumeration
 |  |
@@ -509,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Design
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/rj-karan/my-leetcode-db/tree/master/0225-implement-stack-using-queues) |
 | [0981-time-based-key-value-store](https://github.com/rj-karan/my-leetcode-db/tree/master/0981-time-based-key-value-store) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rj-karan/my-leetcode-db/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/rj-karan/my-leetcode-db/tree/master/1357-apply-discount-every-n-orders) |
@@ -547,4 +549,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [0111-minimum-depth-of-binary-tree](https://github.com/rj-karan/my-leetcode-db/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0113-path-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0113-path-sum-ii) |
 | [0437-path-sum-iii](https://github.com/rj-karan/my-leetcode-db/tree/master/0437-path-sum-iii) |
+## Stack
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/rj-karan/my-leetcode-db/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->

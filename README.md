@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1833-maximum-ice-cream-bars](https://github.com/rj-karan/my-leetcode-db/tree/master/1833-maximum-ice-cream-bars) |
 | [1872-stone-game-viii](https://github.com/rj-karan/my-leetcode-db/tree/master/1872-stone-game-viii) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/rj-karan/my-leetcode-db/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1992-find-all-groups-of-farmland](https://github.com/rj-karan/my-leetcode-db/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rj-karan/my-leetcode-db/tree/master/2073-time-needed-to-buy-tickets) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rj-karan/my-leetcode-db/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/rj-karan/my-leetcode-db/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1020-number-of-enclaves](https://github.com/rj-karan/my-leetcode-db/tree/master/1020-number-of-enclaves) |
 | [1301-number-of-paths-with-max-score](https://github.com/rj-karan/my-leetcode-db/tree/master/1301-number-of-paths-with-max-score) |
 | [1672-richest-customer-wealth](https://github.com/rj-karan/my-leetcode-db/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/rj-karan/my-leetcode-db/tree/master/1992-find-all-groups-of-farmland) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rj-karan/my-leetcode-db/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3665-twisted-mirror-path-count](https://github.com/rj-karan/my-leetcode-db/tree/master/3665-twisted-mirror-path-count) |
 ## Segment Tree
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0733-flood-fill](https://github.com/rj-karan/my-leetcode-db/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/rj-karan/my-leetcode-db/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rj-karan/my-leetcode-db/tree/master/1020-number-of-enclaves) |
+| [1992-find-all-groups-of-farmland](https://github.com/rj-karan/my-leetcode-db/tree/master/1992-find-all-groups-of-farmland) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rj-karan/my-leetcode-db/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/rj-karan/my-leetcode-db/tree/master/3310-remove-methods-from-project) |
 ## Union-Find
@@ -455,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/rj-karan/my-leetcode-db/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/rj-karan/my-leetcode-db/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/rj-karan/my-leetcode-db/tree/master/1020-number-of-enclaves) |
+| [1992-find-all-groups-of-farmland](https://github.com/rj-karan/my-leetcode-db/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/rj-karan/my-leetcode-db/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rj-karan/my-leetcode-db/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Combinatorics

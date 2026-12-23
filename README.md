@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0350-intersection-of-two-arrays-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/rj-karan/my-leetcode-db/tree/master/0455-assign-cookies) |
 | [0542-01-matrix](https://github.com/rj-karan/my-leetcode-db/tree/master/0542-01-matrix) |
+| [0561-array-partition](https://github.com/rj-karan/my-leetcode-db/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/rj-karan/my-leetcode-db/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rj-karan/my-leetcode-db/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/rj-karan/my-leetcode-db/tree/master/0643-maximum-average-subarray-i) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0011-container-with-most-water](https://github.com/rj-karan/my-leetcode-db/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/rj-karan/my-leetcode-db/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/rj-karan/my-leetcode-db/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/rj-karan/my-leetcode-db/tree/master/0621-task-scheduler) |
 | [1323-maximum-69-number](https://github.com/rj-karan/my-leetcode-db/tree/master/1323-maximum-69-number) |
 | [1386-cinema-seat-allocation](https://github.com/rj-karan/my-leetcode-db/tree/master/1386-cinema-seat-allocation) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0350-intersection-of-two-arrays-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/rj-karan/my-leetcode-db/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/rj-karan/my-leetcode-db/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/rj-karan/my-leetcode-db/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/rj-karan/my-leetcode-db/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rj-karan/my-leetcode-db/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/rj-karan/my-leetcode-db/tree/master/0977-squares-of-a-sorted-array) |
@@ -236,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0169-majority-element](https://github.com/rj-karan/my-leetcode-db/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/rj-karan/my-leetcode-db/tree/master/0383-ransom-note) |
+| [0561-array-partition](https://github.com/rj-karan/my-leetcode-db/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/rj-karan/my-leetcode-db/tree/master/0621-task-scheduler) |
 | [1833-maximum-ice-cream-bars](https://github.com/rj-karan/my-leetcode-db/tree/master/1833-maximum-ice-cream-bars) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/rj-karan/my-leetcode-db/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |

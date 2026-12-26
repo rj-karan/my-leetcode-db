@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/rj-karan/my-leetcode-db/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3665-twisted-mirror-path-count](https://github.com/rj-karan/my-leetcode-db/tree/master/3665-twisted-mirror-path-count) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/rj-karan/my-leetcode-db/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/rj-karan/my-leetcode-db/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rj-karan/my-leetcode-db/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/rj-karan/my-leetcode-db/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rj-karan/my-leetcode-db/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/rj-karan/my-leetcode-db/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/rj-karan/my-leetcode-db/tree/master/3842-toggle-light-bulbs) |
 | [4107-find-missing-elements](https://github.com/rj-karan/my-leetcode-db/tree/master/4107-find-missing-elements) |
 ## Two Pointers
 |  |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rj-karan/my-leetcode-db/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3812-smallest-palindromic-rearrangement-i](https://github.com/rj-karan/my-leetcode-db/tree/master/3812-smallest-palindromic-rearrangement-i) |
+| [3842-toggle-light-bulbs](https://github.com/rj-karan/my-leetcode-db/tree/master/3842-toggle-light-bulbs) |
 | [3859-maximum-product-of-two-digits](https://github.com/rj-karan/my-leetcode-db/tree/master/3859-maximum-product-of-two-digits) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4107-find-missing-elements](https://github.com/rj-karan/my-leetcode-db/tree/master/4107-find-missing-elements) |
@@ -461,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2073-time-needed-to-buy-tickets](https://github.com/rj-karan/my-leetcode-db/tree/master/2073-time-needed-to-buy-tickets) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rj-karan/my-leetcode-db/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/rj-karan/my-leetcode-db/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/rj-karan/my-leetcode-db/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |

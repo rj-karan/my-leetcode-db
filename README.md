@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3875-construct-uniform-parity-array-i](https://github.com/rj-karan/my-leetcode-db/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rj-karan/my-leetcode-db/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4107-find-missing-elements](https://github.com/rj-karan/my-leetcode-db/tree/master/4107-find-missing-elements) |
 ## Hash Table
 |  |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1872-stone-game-viii](https://github.com/rj-karan/my-leetcode-db/tree/master/1872-stone-game-viii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/rj-karan/my-leetcode-db/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/rj-karan/my-leetcode-db/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/rj-karan/my-leetcode-db/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
